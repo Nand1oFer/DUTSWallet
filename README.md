@@ -3,7 +3,7 @@
 Billetera digital de DUTS para los estudiantes de las Unidades Tecnológicas de Santander (UTS).
 Proyecto final de Programación Orientada a Objetos, 2026.
 
-**Integrantes:** Andrés Felipe Bayona Ávila · Jhair Fernando Tovar Olarte · Brayan Mauricio Remolina Mendez
+**Integrantes:** Andrés Felipe Bayona Ávila · Jhair Fernando Tovar Olarte · Brayan Mauricio Remolina Mendez - profe Julian Santoyo 
 
 Aplicación de escritorio en Java 17 con interfaz gráfica Swing y base de datos relacional H2 (JDBC).
 
