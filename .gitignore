@@ -1,0 +1,5 @@
+target/
+datos/
+nbproject/private/
+nbactions.xml
+*.class
